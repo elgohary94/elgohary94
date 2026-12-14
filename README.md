@@ -2,7 +2,7 @@
 
 **Full Stack Software Engineer** · Cairo, Egypt
 
-I build web applications with C#, ASP.NET Core, Angular and SQL Server. At 3Pillars Digitalization, I work on Saudi government services, from the application form and approval process to payment confirmation.
+I build web applications with C#, ASP.NET Core, Angular and SQL Server.
 
 [Portfolio](https://elgohary94.github.io/) · [الموقع بالعربية](https://elgohary94.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/ahmed-i-elgohary/) · [Download CV](https://elgohary94.github.io/assets/Ahmed-Elgohary-CV.pdf)
 
